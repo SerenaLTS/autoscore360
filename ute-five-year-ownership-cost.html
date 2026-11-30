@@ -53,7 +53,7 @@
     }
   </style>
   <script type="application/ld+json">
-  {"@context":"https://schema.org","@type":"WebApplication","name":"Ute Ownership Cost and Resale Calculator Australia","url":"https://autoscore360.com/ute-five-year-ownership-cost.html","applicationCategory":"FinanceApplication","operatingSystem":"Any","description":"Compare estimated ute depreciation, fuel, charging, insurance, servicing, repairs, registration and resale over a chosen ownership period.","datePublished":"2026-06-29","dateModified":"2026-10-12","publisher":{"@type":"Organization","name":"Auto Insight Lab by AutoScore360","url":"https://autoscore360.com/"}}
+  {"@context":"https://schema.org","@type":"WebApplication","name":"Ute Ownership Cost and Resale Calculator Australia","url":"https://autoscore360.com/ute-five-year-ownership-cost.html","applicationCategory":"FinanceApplication","operatingSystem":"Any","description":"Compare estimated ute depreciation, fuel, charging, insurance, servicing, repairs, registration and resale over a chosen ownership period.","datePublished":"2026-06-29","dateModified":"2026-11-30","publisher":{"@type":"Organization","name":"Auto Insight Lab by AutoScore360","url":"https://autoscore360.com/"}}
   </script>
   <script src="site-nav.js?v=20261012" defer></script>
 </head>
@@ -70,7 +70,7 @@
     <section class="section">
       <h2>Choose a starting scenario</h2>
       <p class="small">Choose two model presets, an ownership period and a use scenario. Presets are research starting points—not dealer quotes or guaranteed future resale values—and every field remains editable.</p>
-      <div class="callout"><strong>Vehicle library:</strong> both selectors contain every ute currently covered by the site. Choose any two—even two diesel vehicles or two PHEVs. Incoming/watchlist vehicles use provisional placeholder pricing and should only be used for scenario planning until Australian retail details are final.</div>
+      <div class="callout"><strong>Vehicle library:</strong> both selectors contain every ute currently covered by the site. Choose any two—even two diesel vehicles or two PHEVs. Pre-launch models use the latest published price basis where available; unconfirmed ownership costs remain assumptions. Chery Stockman uses the $52,990 Urban MSRP (not driveaway), with delivery scheduled from February 2027.</div>
       <div class="global-controls">
         <label>Ownership period (years)<input id="years" type="number" min="1" max="15" value="5"></label>
         <label>Calculation basis<input value="AUD · nominal dollars · no finance interest" disabled></label>
@@ -100,7 +100,7 @@
               <option value="ford-ranger-phev">Ford Ranger PHEV</option>
               <option value="gwm-alpha-phev">GWM Cannon Alpha PHEV</option>
               <option value="jac-hunter-phev">JAC Hunter Pro PHEV (on sale; estimated driveaway)</option>
-              <option value="chery-stockman">Chery Stockman PHEV (watchlist)</option>
+              <option value="chery-stockman">Chery Stockman Urban PHEV (pre-launch MSRP scenario)</option>
               <option value="custom-diesel">Custom diesel ute</option>
               <option value="custom-phev">Custom PHEV ute</option>
             </select>
@@ -141,7 +141,7 @@
               <option value="ford-ranger-phev">Ford Ranger PHEV</option>
               <option value="gwm-alpha-phev">GWM Cannon Alpha PHEV</option>
               <option value="jac-hunter-phev">JAC Hunter Pro PHEV (on sale; estimated driveaway)</option>
-              <option value="chery-stockman">Chery Stockman PHEV (watchlist)</option>
+              <option value="chery-stockman">Chery Stockman Urban PHEV (pre-launch MSRP scenario)</option>
               <option value="custom-phev">Custom PHEV ute</option>
               <option value="custom-diesel">Custom diesel ute</option>
             </select>
@@ -361,7 +361,7 @@
       "ford-ranger-phev": phevPreset("Ford Ranger PHEV", {price:71000, firstdep:20, laterdep:11, kwh:27, insurance:2400, service:950}),
       "gwm-alpha-phev": phevPreset("GWM Cannon Alpha PHEV", {price:65000, firstdep:23, laterdep:12.5, kwh:30, insurance:2250, service:850}),
       "jac-hunter-phev": phevPreset("JAC Hunter Pro PHEV", {price:55000, firstdep:25, laterdep:14, kwh:29, insurance:2200, service:850}),
-      "chery-stockman": phevPreset("Chery Stockman PHEV", {price:60000, firstdep:26, laterdep:14, kwh:30, insurance:2200, service:900}),
+      "chery-stockman": phevPreset("Chery Stockman Urban PHEV (pre-launch MSRP scenario)", {price:52990, firstdep:26, laterdep:14, kwh:30, insurance:2200, service:900}),
       "custom-diesel": dieselPreset("Custom diesel ute", {firstdep:18, use:9, insurance:1800, service:1100, repairs:400}),
       "custom-phev": phevPreset("Custom PHEV ute", {price:70000})
     };
@@ -381,7 +381,7 @@
       "ford-ranger-phev": {status:"On sale / availability varies", confidence:"Medium", source:"PHEV model page and public specifications", url:"ford.html#phev"},
       "gwm-alpha-phev": {status:"On sale", confidence:"Medium", source:"PHEV model page and public specifications", url:"gwm-cannon-alpha-phev.html"},
       "jac-hunter-phev": {status:"On sale", confidence:"Low", checked:"24 September 2026", source:"Pro launch list $49,988 + estimated $5,012 on-road allowance = $55,000 scenario, not a dealer quote. Replace with actual driveaway price; running costs and resale remain assumptions", url:"jac-hunter-phev.html"},
-      "chery-stockman": {status:"Watchlist", confidence:"Low", source:"Concept/announced figures; final inputs pending", url:"chery-kp31-phev.html"},
+      "chery-stockman": {status:"Pre-launch; deliveries scheduled from February 2027", confidence:"Low", checked:"30 November 2026", source:"Published $52,990 Urban MSRP (not driveaway); running costs and resale remain assumptions", url:"chery-kp31-phev.html"},
       "custom-diesel": {status:"User-defined", confidence:"Low", source:"User-entered assumptions", url:"data-sources.html"},
       "custom-phev": {status:"User-defined", confidence:"Low", source:"User-entered assumptions", url:"data-sources.html"}
     };
