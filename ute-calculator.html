@@ -720,7 +720,7 @@
   "name": "Australia Ute Calculator",
   "url": "https://autoscore360.com/ute-calculator.html",
   "description": "Rank Australian utes with adjustable weights for safety, economy, performance, ownership confidence and sales, with evidence-confidence labels.",
-  "dateModified": "2026-10-12",
+  "dateModified": "2026-11-30",
   "applicationCategory": "AutomotiveApplication",
   "operatingSystem": "Any",
   "publisher": {
@@ -765,8 +765,8 @@
           to show how the main players compare under one declared decision model.
         </p>
         <div class="hunter-tool-path" style="margin:1rem 0;padding:1rem;border:1px solid #64748b;border-radius:10px">
-          <h2 style="font-size:1.1rem;margin:0 0 .5rem">Considering JAC Hunter PHEV?</h2>
-          <p>This scoring model does not yet include Hunter. Compare its published specifications and estimate ownership costs using your own mileage, charging and purchase-price assumptions.</p>
+          <h2 style="font-size:1.1rem;margin:0 0 .5rem">JAC Hunter PHEV is now included</h2>
+          <p>Hunter Pro/X pairs a 360kW plug-in hybrid system and 31.2kWh LFP battery with up to 100km NEDC electric range, 3,500kg braked towing and 915kg nominal payload. ANCAP lists a five-star rating for all variants. It appears in the ranking with low evidence confidence; economy and ownership inputs remain provisional while comparable Australian charging-cost and long-term ownership data develops.</p>
           <div class="hero-cta-row">
             <a class="hero-btn-secondary" href="jac-hunter-phev.html">Hunter price and specs</a>
             <a class="hero-btn-secondary" href="phev-ute-comparison.html">Compare PHEV utes</a>
@@ -780,7 +780,7 @@
           <div class="hero-pill">
             <span>JAC, GWM, LDV &amp; BYD stacked against Hilux, Ranger, Triton and more</span>
           </div>
-          <div class="hero-pill"><span>Model v2.0 • Updated 20 July 2026 • Evidence confidence shown separately</span></div>
+          <div class="hero-pill"><span>Model v2.1 • Updated 30 November 2026 • Evidence confidence shown separately</span></div>
         </div>
         <div class="hero-cta-row">
           <a href="#calculator-section" class="hero-btn-primary">
@@ -968,11 +968,13 @@
             <tr><td>7</td><td>Mazda BT-50</td><td>61.6</td></tr>
             <tr><td>8</td><td>LDV Terron 9 / MG U9</td><td>59.1</td></tr>
             <tr><td>9</td><td>Kia Tasman</td><td>58.5</td></tr>
-            <tr><td>10</td><td>Volkswagen Amarok</td><td>53.2</td></tr>
-            <tr><td>11</td><td>BYD Shark 6</td><td>50.0</td></tr>
-            <tr><td>12</td><td>Jeep Gladiator</td><td>33.4</td></tr>
+            <tr><td>10</td><td>JAC Hunter PHEV (Pro/X)</td><td>55.9*</td></tr>
+            <tr><td>11</td><td>Volkswagen Amarok</td><td>53.2</td></tr>
+            <tr><td>12</td><td>BYD Shark 6</td><td>50.0</td></tr>
+            <tr><td>13</td><td>Jeep Gladiator</td><td>33.4</td></tr>
           </tbody>
         </table>
+        <p><strong>*Hunter’s 55.9 score and rank are provisional.</strong> ANCAP provides its safety input. Economy is held at a neutral 50 until the model can compare a like-for-like seven-year fuel-and-charging cost; performance and ownership-confidence inputs are also provisional. Hunter’s published 915kg payload and 3,500kg braked towing rating do not mean both can be used at once: GVM, GCM, axle and towball limits still apply. See the <a href="https://www.ancap.com.au/safety-ratings/jac/hunter/f9f80e" target="_blank" rel="noopener">ANCAP assessment</a> and <a href="https://jacute.com.au/models/jac-hunter/" target="_blank" rel="noopener">JAC Australia specifications</a>.</p>
         <p>
           Hilux and Ranger still come out on top, which matches what you see on Aussie roads. But the interesting part
           is how the newer Chinese brands show up when you score them on the same scale.
@@ -1122,6 +1124,7 @@
     // ===== Static data =====
     const UTE_DATA = [
       { brand_model: "JAC T9", sales_tier: "C", OwnershipConfidenceScore: 81.11346427388636, evidence_confidence: "Low–Medium", SafetyScore: 93.42376470588236, EconomyScore: 93.0, PerformanceScore: 78.35534986669349 },
+      { brand_model: "JAC Hunter PHEV (Pro/X)", sales_tier: "C", OwnershipConfidenceScore: 77.0, evidence_confidence: "Low · provisional", SafetyScore: 93.42376470588236, EconomyScore: 50.0, PerformanceScore: 80.0 },
       { brand_model: "Mitsubishi Triton", sales_tier: "A", OwnershipConfidenceScore: 84.33940175064713, evidence_confidence: "High", SafetyScore: 86.40447060000001, EconomyScore: 80.0, PerformanceScore: 92.3 },
       { brand_model: "LDV Terron 9/MG U9", sales_tier: "C", OwnershipConfidenceScore: 74.65, evidence_confidence: "Low", SafetyScore: 93.85094120000001, EconomyScore: 82.49, PerformanceScore: 74.09347826086957 },
       { brand_model: "GWM Cannon", sales_tier: "B", OwnershipConfidenceScore: 74.79578872, evidence_confidence: "Medium", SafetyScore: 80.86401274, EconomyScore: 86.8, PerformanceScore: 74.08149303284873 },
