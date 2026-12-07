@@ -184,6 +184,13 @@
       margin-bottom: 32px;
     }
 
+    /* The disclosure is a full-width row above the two-column hero. */
+    .hero > .hero-disclosure {
+      grid-column: 1 / -1;
+      justify-self: stretch;
+      margin: 0;
+    }
+
     .hero-left { color: #E5E7EB; }
 
     .hero-kicker {
@@ -753,7 +760,7 @@
 
   <main class="page">
     <!-- Hero -->
-    <section class="hero"><p class="note" role="note"><strong>Commercial disclosure:</strong> AutoScore360 has a commercial interest in promoting JAC ute models and is associated with RUMBLE Auto, a SITRAK dealer. This is source-based information, not an independent road test. Compare cited specifications, warranty terms, safety coverage and ownership evidence across brands.</p>
+    <section class="hero"><p class="note hero-disclosure" role="note"><strong>Commercial disclosure:</strong> AutoScore360 has a commercial interest in promoting JAC ute models and is associated with RUMBLE Auto, a SITRAK dealer. This is source-based information, not an independent road test. Compare cited specifications, warranty terms, safety coverage and ownership evidence across brands.</p>
       <div class="hero-left">
         <div class="hero-kicker">
           <div class="hero-kicker-dot"></div>
